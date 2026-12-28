@@ -1,0 +1,20 @@
+# IDE
+.idea/
+**/.idea/
+*.iml
+
+# Build output
+AI-life-backend/target/
+
+# nginx runtime / 可执行文件
+AI-life-frontend/logs/
+AI-life-frontend/temp/
+AI-life-frontend/nginx.exe
+
+# logs
+*.log
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
